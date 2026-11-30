@@ -9,6 +9,7 @@
    docs/esp32/esp32
    docs/foxbit/foxbit
    docs/microbit/microbit
+   docs/ai/ai
    docs/raspberrypi/raspberrypi
    docs/othermodules/othermodules
    docs/3D Printing.rst

@@ -605,7 +605,6 @@ Other Modules
 
   <a href="https://docs.keyestudio.com/projects/KS0508/en/latest/" target="_blank">KS0508 Keyestudio PCF8591 AD Adapter Module</a>
 
-
 * |KS0511 Keyestudio Quick Connectors Ultrasonic Module(CS100A Chip/Black/Environment-friendly)|
 
 .. |KS0511 Keyestudio Quick Connectors Ultrasonic Module(CS100A Chip/Black/Environment-friendly)| raw:: html
@@ -617,7 +616,6 @@ Other Modules
 .. |KS0517 Keyestudio DS1302 Clock Sensor(Black and Eco-friendly)| raw:: html
 
   <a href="https://docs.keyestudio.com/projects/KS0517/en/latest/" target="_blank">KS0517 Keyestudio DS1302 Clock Sensor(Black and Eco-friendly)</a>
-
 
 * |KS0532 Keyestudio 1.3 128x64 OLED Display with IIC Ports|
 
@@ -643,13 +641,11 @@ Other Modules
 
   <a href="https://docs.keyestudio.com/projects/KS0606/en/latest/" target="_blank">KS0606 Keyestudio 1.54-inch TFT Display</a>
 
-
 * |KS2002 EASY Plug CCS811 CO2 Air Quality Sensor(Black and Eco-friendly)|
 
 .. |KS2002 EASY Plug CCS811 CO2 Air Quality Sensor(Black and Eco-friendly)| raw:: html
 
   <a href="https://docs.keyestudio.com/projects/KS2002/en/latest/" target="_blank">KS2002 EASY Plug CCS811 CO2 Air Quality Sensor(Black and Eco-friendly)</a>
-
 
 * |KS6001 KS6002 KS6003 KS6004 KS6005 keyestudio LED Module|
 
@@ -662,7 +658,6 @@ Other Modules
 .. |KS6020 KS6020S keyestudio Flame sensor Module| raw:: html
 
   <a href="https://docs.keyestudio.com/projects/KS6020-KS6020S/en/latest/" target="_blank">KS6020 KS6020S keyestudio Flame sensor Module</a>
-
 
 * |KS6026 KS6026S keyestudio Light Sensor (LDR) Module|
 
@@ -682,13 +677,11 @@ Other Modules
 
   <a href="https://docs.keyestudio.com/projects/KS6034/en/latest/" target="_blank">KS6034 18B20 Module</a>
 
-
 * |KS6079 KS6079S keyestudio AHT20 Temperature and Humidity Sensor Module|
 
 .. |KS6079 KS6079S keyestudio AHT20 Temperature and Humidity Sensor Module| raw:: html
 
   <a href="https://docs.keyestudio.com/projects/KS6079-KS6079S/en/latest/" target="_blank">KS6079 KS6079S keyestudio AHT20 Temperature and Humidity Sensor Module</a>
-
 
 * |KS6082 keyestudio 2021 Atomization Module|
 
@@ -696,37 +689,17 @@ Other Modules
 
   <a href="https://docs.keyestudio.com/projects/KS6082/en/latest/" target="_blank">KS6082 keyestudio 2021 Atomization Module</a>
 
-* |KS6084 keyestudio DIY Electronic Building Blocks SU03 Xiaozhi English Voice Module|
-
-.. |KS6084 keyestudio DIY Electronic Building Blocks SU03 Xiaozhi English Voice Module| raw:: html
-
-  <a href="https://docs.keyestudio.com/projects/KS6084/en/latest/" target="_blank">KS6084 keyestudio DIY Electronic Building Blocks SU03 Xiaozhi English Voice Module</a>
-
-* |KS6085 keyestudio I2S Audio Power Amplifier Module|
-
-.. |KS6085 keyestudio I2S Audio Power Amplifier Module| raw:: html
-
-  <a href="https://docs.keyestudio.com/projects/KS6085/en/latest/" target="_blank">KS6085 keyestudio I2S Audio Power Amplifier Module</a>
-
 * |KS6086 keyestudio MES Microphone Module|
 
 .. |KS6086 keyestudio MES Microphone Module| raw:: html
 
   <a href="https://docs.keyestudio.com/projects/KS6086/en/latest/" target="_blank">KS6086 keyestudio MES Microphone Module</a>
 
-* |KS6089 keyestudio DIY Electronic Brick ICS Microphone Module|
-
-.. |KS6089 keyestudio DIY Electronic Brick ICS Microphone Module| raw:: html
-
-  <a href="https://docs.keyestudio.com/projects/KS6089/en/latest/" target="_blank">KS6089 keyestudio DIY Electronic Brick ICS Microphone Module</a>
-
-
 * |KS6091 keyestudio I2S Audio Power Amplifier Module (headphone jack)|
 
 .. |KS6091 keyestudio I2S Audio Power Amplifier Module (headphone jack)| raw:: html
 
   <a href="https://docs.keyestudio.com/projects/KS6091/en/latest/" target="_blank">KS6091 keyestudio I2S Audio Power Amplifier Module (headphone jack)</a>
-
 
 * |MD0798 Servo Control Module|
 
@@ -1143,12 +1116,6 @@ Wireless
 
 Starter kit
 =========================
-
-* |KT0351 Sengo2 Smart Vision Card Maker Extension Kit|
-
-.. |KT0351 Sengo2 Smart Vision Card Maker Extension Kit| raw:: html
-
-  <a href="https://docs.keyestudio.com/projects/KT0351/en/latest/" target="_blank">KT0351 Sengo2 Smart Vision Card Maker Extension Kit</a>
 
 * |KT0365 Sengo1  AI Vision Card Maker Extension Kit|
 
