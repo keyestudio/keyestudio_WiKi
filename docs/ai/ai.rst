@@ -128,11 +128,11 @@ AI module
 
   <a href="https://docs.keyestudio.com/projects/KS5035/en/latest/" target="_blank">KS5035 Keyestudio ESP32 S3 Mini Sensor Shield</a>
 
-* |KS6084 keyestudio DIY Electronic Building Blocks SU03 Xiaozhi English Voice Module|
+* |KS6084 KS0601 KS0602 keyestudio DIY Electronic Building Blocks SU03 Xiaozhi English Voice Module|
 
-.. |KS6084 keyestudio DIY Electronic Building Blocks SU03 Xiaozhi English Voice Module| raw:: html
+.. |KS6084 KS0601 KS0602 keyestudio DIY Electronic Building Blocks SU03 Xiaozhi English Voice Module| raw:: html
 
-  <a href="https://docs.keyestudio.com/projects/KS6084/en/latest/" target="_blank">KS6084 keyestudio DIY Electronic Building Blocks SU03 Xiaozhi English Voice Module</a>
+  <a href="https://docs.keyestudio.com/projects/KS6084/en/latest/" target="_blank">KS6084 KS0601 KS0602 keyestudio DIY Electronic Building Blocks SU03 Xiaozhi English Voice Module</a>
 
 * |KS6085 keyestudio I2S Audio Power Amplifier Module|
 
@@ -151,18 +151,6 @@ AI module
 .. |MD2001 ESP32 S3 Cam AI Sensor Shield - Pin header| raw:: html
 
   <a href="https://docs.keyestudio.com/projects/MD2001/en/latest/" target="_blank">MD2001 ESP32 S3 Cam AI Sensor Shield - Pin header</a>
-
-* |KS0601 Keyestudio DIY STEM Electronic Module SU03 XiaoZhi English Voice Module|
-
-.. |KS0601 Keyestudio DIY STEM Electronic Module SU03 XiaoZhi English Voice Module| raw:: html
-
-  <a href="" target="_blank">KS0601 Keyestudio DIY STEM Electronic Module SU03 XiaoZhi English Voice Module</a>
-
-* |KS0602 Keyestudio DIY STEM Electronic Module High Precision Recognition SU03 Xiaozhi English Voice Module|
-
-.. |KS0602 Keyestudio DIY STEM Electronic Module High Precision Recognition SU03 Xiaozhi English Voice Module| raw:: html
-
-  <a href="" target="_blank">KS0602 Keyestudio DIY STEM Electronic Module High Precision Recognition SU03 Xiaozhi English Voice Module</a>
 
 * |62520108 1.54 Inches IPS Full-View Display|
 
