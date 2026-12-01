@@ -36,11 +36,11 @@ AI Development Board
 
   <a href="https://docs.keyestudio.com/projects/ESP32-S3/en/latest/" target="_blank">MD0750 ESP32-S3-DevKitC-1 Development Board</a>
 
-* |KT0366|
+* |KT0366 2.8 Inch ESP32-S3 Color Display|
 
-.. |KT0366| raw:: html
+.. |KT0366 2.8 Inch ESP32-S3 Color Display| raw:: html
 
-  <a href="" target="_blank">KT0366</a>
+  <a href="" target="_blank">KT0366 2.8 Inch ESP32-S3 Color Display</a>
 
 
 AI starter kit
@@ -112,11 +112,11 @@ AI Camera
 
   <a href="https://docs.keyestudio.com/projects/KT0351/en/latest/" target="_blank">KT0351 Sengo2 Smart Vision Card Maker Extension Kit</a>
 
-* |WD0015|
+* |WD0015 Sentry 2 vision sensor|
 
-.. |WD0015| raw:: html
+.. |WD0015 Sentry 2 vision sensor| raw:: html
 
-  <a href="" target="_blank">WD0015</a>
+  <a href="" target="_blank">WD0015 Sentry 2 vision sensor</a>
 
 
 AI module
@@ -152,23 +152,23 @@ AI module
 
   <a href="https://docs.keyestudio.com/projects/MD2001/en/latest/" target="_blank">MD2001 ESP32 S3 Cam AI Sensor Shield - Pin header</a>
 
-* |KS0601|
+* |KS0601 Keyestudio DIY STEM Electronic Module SU03 XiaoZhi English Voice Module|
 
-.. |KS0601| raw:: html
+.. |KS0601 Keyestudio DIY STEM Electronic Module SU03 XiaoZhi English Voice Module| raw:: html
 
-  <a href="" target="_blank">KS0601</a>
+  <a href="" target="_blank">KS0601 Keyestudio DIY STEM Electronic Module SU03 XiaoZhi English Voice Module</a>
 
-* |KS0602|
+* |KS0602 Keyestudio DIY STEM Electronic Module High Precision Recognition SU03 Xiaozhi English Voice Module|
 
-.. |KS0602| raw:: html
+.. |KS0602 Keyestudio DIY STEM Electronic Module High Precision Recognition SU03 Xiaozhi English Voice Module| raw:: html
 
-  <a href="" target="_blank">KS0602</a>
+  <a href="" target="_blank">KS0602 Keyestudio DIY STEM Electronic Module High Precision Recognition SU03 Xiaozhi English Voice Module</a>
 
-* |62520108|
+* |62520108 1.54 Inches IPS Full-View Display|
 
-.. |62520108| raw:: html
+.. |62520108 1.54 Inches IPS Full-View Display| raw:: html
 
-  <a href="" target="_blank">62520108</a>
+  <a href="" target="_blank">62520108 1.54 Inches IPS Full-View Display</a>
 
 
 
