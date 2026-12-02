@@ -717,6 +717,13 @@ Other Modules
 LCDs LEDs and Displays
 =======================
 
+* |62520112-62520113-62520114-62520115-62520116 ESP32-S3 Display|
+
+.. |62520112-62520113-62520114-62520115-62520116 ESP32-S3 Display| raw:: html
+
+  <a href="https://docs.keyestudio.com/projects/62520112-62520113-62520114-62520115-62520116/en/latest/" target="_blank">62520112-62520113-62520114-62520115-62520116 ESP32-S3 Display</a>
+
+
 * |KS0010 keyestudio 3W LED Module|
 
 .. |KS0010 keyestudio 3W LED Module| raw:: html
