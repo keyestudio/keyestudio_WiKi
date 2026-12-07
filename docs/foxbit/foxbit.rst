@@ -20,6 +20,11 @@ Foxbit
 
   <a href="https://docs.keyestudio.com/projects/FB0004/en/latest/" target="_blank">FB0004 XGO-lite Robot Dog Tutorials</a>
 
+* |FB0006 Reverse-Insertion-Protected Terminal Sensor Expansion Board|
+
+.. |FB0006 Reverse-Insertion-Protected Terminal Sensor Expansion Board| raw:: html
+
+  <a href="https://docs.keyestudio.com/projects/FB0006/en/latest/" target="_blank">FB0006 Reverse-Insertion-Protected Terminal Sensor Expansion Board</a>
 
 
 * |FB1001-Foxbit go development kit|
