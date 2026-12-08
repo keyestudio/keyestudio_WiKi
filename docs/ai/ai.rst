@@ -40,7 +40,7 @@ AI Development Board
 
 .. |KT0366 2.8 Inch ESP32-S3 Color Display| raw:: html
 
-  <a href="" target="_blank">KT0366 2.8 Inch ESP32-S3 Color Display</a>
+  <a href="https://docs.keyestudio.com/projects/KT0366-KT0367/en/latest/" target="_blank">KT0366 2.8 Inch ESP32-S3 Color Display</a>
 
 
 AI starter kit
